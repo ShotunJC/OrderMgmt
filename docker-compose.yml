@@ -47,6 +47,7 @@ services:
       Rabbit__Port: "5672"
       Rabbit__User: "guest"
       Rabbit__Pass: "guest"
+      Seed__Enabled: "true"
     ports:
       - "8080:8080"
     healthcheck:

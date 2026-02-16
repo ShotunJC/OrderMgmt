@@ -93,6 +93,13 @@ if (!app.Environment.IsEnvironment("Test"))
     db.Database.Migrate();
 }
 
+if (app.Environment.IsDevelopment() && builder.Configuration.GetValue<bool>("Seed:Enabled"))
+{
+    using var scope = app.Services.CreateScope();
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    await SeedData.EnsureSeededAsync(db, orderCount: 1000);
+}
+
 
 await app.RunAsync();
 
