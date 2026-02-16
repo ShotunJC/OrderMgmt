@@ -15,11 +15,15 @@ public class Order
 
     public List<OrderLineItem> LineItems { get; set; } = new();
 
-    // SQL Server rowversion concurrency token (required in later migration per brief)
-    public byte[] RowVersion { get; set; } = Array.Empty<byte>();
+    public byte[]? RowVersion { get; set; }
 
     public void RecalculateTotal()
     {
         TotalAmount = LineItems.Sum(li => li.Quantity * li.UnitPrice);
+    }
+
+    public void BumpRowVersion()
+    {
+        RowVersion = Guid.NewGuid().ToByteArray();
     }
 }

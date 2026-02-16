@@ -70,7 +70,7 @@ public class OrdersController : ControllerBase
         }
 
         order.RecalculateTotal(); // server-side compute total
-
+        order.BumpRowVersion();
         _db.Orders.Add(order);
         await _db.SaveChangesAsync(ct);
 
@@ -104,7 +104,7 @@ public class OrdersController : ControllerBase
 
         if (order is null) return NotFound();
 
-        var etag = order.RowVersion.ToEtag();
+        var etag = ResponseMappers.ToEtag(order.RowVersion);
         Response.Headers.ETag = $"\"{etag}\""; 
 
         return Ok(order.ToResponse(etag));
@@ -227,7 +227,7 @@ public class OrdersController : ControllerBase
             await SaveIdem(idemKey!, route, 400, body, ct);
             return BadRequest(errorObj);
         }
-
+        order.BumpRowVersion();
         order.Status = req.NewStatus;
 
         try

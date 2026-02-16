@@ -41,6 +41,12 @@ public static class ResponseMappers
     }
 
 
-    public static string ToEtag(this byte[] rowVersion)
-        => Convert.ToBase64String(rowVersion);
+public static string ToEtag(byte[]? rowVersion)
+{
+    if (rowVersion is null || rowVersion.Length == 0)
+        return "\"\""; // or return null and skip header, but empty ETag is simplest
+
+    return $"\"{Convert.ToBase64String(rowVersion)}\"";
+}
+
 }

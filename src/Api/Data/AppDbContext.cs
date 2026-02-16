@@ -40,8 +40,18 @@ public class AppDbContext : DbContext
             e.Property(x => x.CurrencyCode).HasMaxLength(3).IsUnicode(false).IsRequired();
             e.Property(x => x.TotalAmount).HasPrecision(18, 2).IsRequired();
 
-            // Concurrency token (rowversion) — explicitly requested as recommended evolution
-            e.Property(x => x.RowVersion).IsRowVersion();
+            if (Database.IsSqlServer())
+            {
+                e.Property(x => x.RowVersion)
+                    .IsRowVersion()
+                    .IsConcurrencyToken();
+            }
+            else
+            {
+                e.Property(x => x.RowVersion)
+                    .IsConcurrencyToken();
+            }
+
 
             e.HasOne(x => x.Customer)
                 .WithMany(c => c.Orders)

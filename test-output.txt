@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Worker -> C:\Users\shotg\Documents\Project\src\Worker\bin\Debug\net10.0\Worker.dll
+  Api -> C:\Users\shotg\Documents\Project\src\Api\bin\Debug\net10.0\Api.dll
+  Api.Tests -> C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll
+Test run for C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 1 s - Api.Tests.dll (net10.0)

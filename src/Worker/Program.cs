@@ -20,10 +20,4 @@ builder.Services.AddHostedService<RabbitConsumerService>();
 
 var host = builder.Build();
 
-using (var scope = host.Services.CreateScope())
-{
-    var db = scope.ServiceProvider.GetRequiredService<WorkerDbContext>();
-    db.Database.Migrate();
-}
-
 await host.RunAsync();

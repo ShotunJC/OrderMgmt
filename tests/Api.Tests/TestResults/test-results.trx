@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="24d6ddf6-1d5e-479f-ada3-599181dcf56b" name="shotg@DESKTOP-490R361 2026-02-16 15:00:38" runUser="DESKTOP-490R361\shotg" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-02-16T15:00:38.3483042+02:00" queuing="2026-02-16T15:00:38.3483044+02:00" start="2026-02-16T15:00:36.5725388+02:00" finish="2026-02-16T15:00:38.5621162+02:00" />
+  <TestSettings name="default" id="541c7fb3-9809-4672-9146-2225f5cdd7ad">
+    <Deployment runDeploymentRoot="shotg_DESKTOP-490R361_2026-02-16_15_00_38" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="47099808-7f02-45dc-889b-1c2034a2e6ad" testId="c8eaeb24-c06b-0286-69fa-03dcadec5d22" testName="Api.Tests.OrdersApiTests.GetOrderById_Returns200_AndEtagHeader" computerName="DESKTOP-490R361" duration="00:00:00.0165153" startTime="2026-02-16T15:00:38.4894205+02:00" endTime="2026-02-16T15:00:38.5059682+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47099808-7f02-45dc-889b-1c2034a2e6ad" />
+    <UnitTestResult executionId="0702f048-8518-4c44-ad45-8463ed31a4d3" testId="2d26276d-495e-91aa-cc33-be2263ca4cd0" testName="Api.Tests.CustomersApiTests.CreateCustomer_Returns201" computerName="DESKTOP-490R361" duration="00:00:00.8096936" startTime="2026-02-16T15:00:37.4242949+02:00" endTime="2026-02-16T15:00:38.2399338+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0702f048-8518-4c44-ad45-8463ed31a4d3" />
+    <UnitTestResult executionId="bdd3c16e-8e71-4453-a9c1-a23ef8bf27a9" testId="6ce4fbef-9c9f-2a47-e008-dce319e851fb" testName="Api.Tests.CustomersApiTests.ListCustomers_Returns200" computerName="DESKTOP-490R361" duration="00:00:00.0321415" startTime="2026-02-16T15:00:38.2561006+02:00" endTime="2026-02-16T15:00:38.2883466+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bdd3c16e-8e71-4453-a9c1-a23ef8bf27a9" />
+    <UnitTestResult executionId="e25d6af6-08f8-4ee5-ba03-33550668de54" testId="319f120b-465d-e350-01c5-4a79b409976c" testName="Api.Tests.OrdersApiTests.UpdateStatus_WithoutIfMatch_Returns428" computerName="DESKTOP-490R361" duration="00:00:00.0061870" startTime="2026-02-16T15:00:38.5062159+02:00" endTime="2026-02-16T15:00:38.5124246+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e25d6af6-08f8-4ee5-ba03-33550668de54" />
+    <UnitTestResult executionId="c87f60ac-7fc0-4376-b5ca-044192c14d3a" testId="e7574ebf-6cf1-916c-1e9d-c9d6376fcbdb" testName="Api.Tests.OrdersApiTests.CreateOrder_Returns201_AndLocation" computerName="DESKTOP-490R361" duration="00:00:00.0062370" startTime="2026-02-16T15:00:38.4829351+02:00" endTime="2026-02-16T15:00:38.4891965+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c87f60ac-7fc0-4376-b5ca-044192c14d3a" />
+    <UnitTestResult executionId="4d0efb3f-bc05-43f6-9e39-7ca43eea9d90" testId="76860444-cc55-3fdd-4857-0de341d241c3" testName="Api.Tests.OrdersApiTests.UpdateStatus_WithWrongEtag_Returns412" computerName="DESKTOP-490R361" duration="00:00:01.0259960" startTime="2026-02-16T15:00:37.4242950+02:00" endTime="2026-02-16T15:00:38.4538766+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d0efb3f-bc05-43f6-9e39-7ca43eea9d90" />
+    <UnitTestResult executionId="b5cd4f06-24f2-4301-a8b6-1b05e00daf09" testId="6bbc6786-cb23-907b-eebe-f02e33673f8e" testName="Api.Tests.OrdersApiTests.UpdateStatus_SameIdempotencyKey_ReturnsSameResult" computerName="DESKTOP-490R361" duration="00:00:00.0285805" startTime="2026-02-16T15:00:38.4540817+02:00" endTime="2026-02-16T15:00:38.4826927+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b5cd4f06-24f2-4301-a8b6-1b05e00daf09" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Api.Tests.OrdersApiTests.GetOrderById_Returns200_AndEtagHeader" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="c8eaeb24-c06b-0286-69fa-03dcadec5d22">
+      <Execution id="47099808-7f02-45dc-889b-1c2034a2e6ad" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.OrdersApiTests" name="GetOrderById_Returns200_AndEtagHeader" />
+    </UnitTest>
+    <UnitTest name="Api.Tests.OrdersApiTests.CreateOrder_Returns201_AndLocation" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="e7574ebf-6cf1-916c-1e9d-c9d6376fcbdb">
+      <Execution id="c87f60ac-7fc0-4376-b5ca-044192c14d3a" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.OrdersApiTests" name="CreateOrder_Returns201_AndLocation" />
+    </UnitTest>
+    <UnitTest name="Api.Tests.OrdersApiTests.UpdateStatus_SameIdempotencyKey_ReturnsSameResult" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="6bbc6786-cb23-907b-eebe-f02e33673f8e">
+      <Execution id="b5cd4f06-24f2-4301-a8b6-1b05e00daf09" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.OrdersApiTests" name="UpdateStatus_SameIdempotencyKey_ReturnsSameResult" />
+    </UnitTest>
+    <UnitTest name="Api.Tests.CustomersApiTests.ListCustomers_Returns200" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="6ce4fbef-9c9f-2a47-e008-dce319e851fb">
+      <Execution id="bdd3c16e-8e71-4453-a9c1-a23ef8bf27a9" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.CustomersApiTests" name="ListCustomers_Returns200" />
+    </UnitTest>
+    <UnitTest name="Api.Tests.OrdersApiTests.UpdateStatus_WithWrongEtag_Returns412" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="76860444-cc55-3fdd-4857-0de341d241c3">
+      <Execution id="4d0efb3f-bc05-43f6-9e39-7ca43eea9d90" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.OrdersApiTests" name="UpdateStatus_WithWrongEtag_Returns412" />
+    </UnitTest>
+    <UnitTest name="Api.Tests.CustomersApiTests.CreateCustomer_Returns201" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="2d26276d-495e-91aa-cc33-be2263ca4cd0">
+      <Execution id="0702f048-8518-4c44-ad45-8463ed31a4d3" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.CustomersApiTests" name="CreateCustomer_Returns201" />
+    </UnitTest>
+    <UnitTest name="Api.Tests.OrdersApiTests.UpdateStatus_WithoutIfMatch_Returns428" storage="c:\users\shotg\documents\project\tests\api.tests\bin\debug\net10.0\api.tests.dll" id="319f120b-465d-e350-01c5-4a79b409976c">
+      <Execution id="e25d6af6-08f8-4ee5-ba03-33550668de54" />
+      <TestMethod codeBase="C:\Users\shotg\Documents\Project\tests\Api.Tests\bin\Debug\net10.0\Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Api.Tests.OrdersApiTests" name="UpdateStatus_WithoutIfMatch_Returns428" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c8eaeb24-c06b-0286-69fa-03dcadec5d22" executionId="47099808-7f02-45dc-889b-1c2034a2e6ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d26276d-495e-91aa-cc33-be2263ca4cd0" executionId="0702f048-8518-4c44-ad45-8463ed31a4d3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6ce4fbef-9c9f-2a47-e008-dce319e851fb" executionId="bdd3c16e-8e71-4453-a9c1-a23ef8bf27a9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="319f120b-465d-e350-01c5-4a79b409976c" executionId="e25d6af6-08f8-4ee5-ba03-33550668de54" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7574ebf-6cf1-916c-1e9d-c9d6376fcbdb" executionId="c87f60ac-7fc0-4376-b5ca-044192c14d3a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76860444-cc55-3fdd-4857-0de341d241c3" executionId="4d0efb3f-bc05-43f6-9e39-7ca43eea9d90" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6bbc6786-cb23-907b-eebe-f02e33673f8e" executionId="b5cd4f06-24f2-4301-a8b6-1b05e00daf09" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="7" executed="7" passed="7" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.3+b1b99bdeb3 (64-bit .NET 10.0.3)&#xD;
+[xUnit.net 00:00:00.22]   Discovering: Api.Tests&#xD;
+[xUnit.net 00:00:00.35]   Discovered:  Api.Tests&#xD;
+[xUnit.net 00:00:00.47]   Starting:    Api.Tests&#xD;
+[xUnit.net 00:00:01.60]   Finished:    Api.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
